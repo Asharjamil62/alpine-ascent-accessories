@@ -5,7 +5,7 @@ function ProductCard({ product, onView, onAddToCart }) {
         <article className="accessory-card">
             <div className="accessory-card-img">
                 <span className="accessory-badge">{product.category}</span>
-                <img src={product.image.startsWith("/") ? product.image : "/" + product.image} alt={product.name} />
+                <img src={import.meta.env.BASE_URL + product.image} alt={product.name} />
             </div>
             <div className="accessory-card-content">
                 <h3>{product.name}</h3>

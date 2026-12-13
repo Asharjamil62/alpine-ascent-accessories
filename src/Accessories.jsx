@@ -11,7 +11,7 @@ function Accessories({ onAddToCart, onGoToCart }) {
     const categories = ["All", "Bags", "Footwear", "Climbing Gear", "Safety", "Clothing", "Accessories"];
 
     useEffect(() => {
-        fetch("src/js/product.json")
+        fetch(import.meta.env.BASE_URL + "src/js/product.json")
             .then((response) => response.json())
             .then((data) => setProducts(data))
             .catch((error) => console.log("Could not load products", error));

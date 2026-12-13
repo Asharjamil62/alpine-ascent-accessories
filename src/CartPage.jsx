@@ -32,7 +32,7 @@ function CartPage({ cart = [], onRemove, onQuantityChange, onNavigate }) {
                                     <div className="aa-cart-image">
                                         {item.image ? (
                                             <img
-                                                src={item.image.startsWith("/") ? item.image : `/${item.image}`}
+                                                src={import.meta.env.BASE_URL + item.image}
                                                 alt={item.name || "Mountaineering product"}
                                             />
                                         ) : <span>🏔️</span>}

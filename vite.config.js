@@ -3,4 +3,6 @@ import { defineConfig } from "vite";
 
 export default defineConfig({
   plugins: [react()],
+  // GitHub Pages serves this project at /alpine-ascent-accessories/
+  base: "/alpine-ascent-accessories/",
 });

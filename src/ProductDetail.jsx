@@ -25,7 +25,7 @@ function ProductDetail({ product, onBack, onAddToCart, onGoToCart }) {
             <button className="accessory-back-btn" onClick={onBack}>← Back to Accessories</button>
             <div className="accessory-product-box">
                 <div className="accessory-product-image">
-                    <img src={product.image.startsWith("/") ? product.image : "/" + product.image} alt={product.name} />
+                    <img src={import.meta.env.BASE_URL + product.image} alt={product.name} />
                 </div>
                 <div className="accessory-product-info">
                     <span className="accessory-detail-badge">{product.category}</span>
